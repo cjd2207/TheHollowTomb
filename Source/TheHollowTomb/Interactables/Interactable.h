@@ -35,6 +35,6 @@ public:
 	void OnUnfocus();
 	
 	/** Should return whether interaction is allowed */
-	UFUNCTION(BlueprintCallable, Category = "Interactable")
+	UFUNCTION(BlueprintNativeEvent, BlueprintCallable, Category = "Interactable")
 	bool CanInteract() const;
 };

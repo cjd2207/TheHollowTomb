@@ -38,6 +38,6 @@ public:
 
 private:
     UPROPERTY(EditAnywhere, Category = "Interactable")
-    bool bCanInteract = true
+    bool bCanInteract = true;
 };
 
